@@ -38,9 +38,3 @@ This starts your development environment accessible by default at [http://localh
 Congratulations 🎉🎉🎉 Now you’re ready to make changes to your pages!
 
 Try editing the home page in `src/pages/index.html`. Saved changes will live reload in the browser.
-
-## Release Notes
-
-Latest version: ![Version](https://img.shields.io/github/package-json/v/ucoline/fkit)
-
-You can see more releases on [GitHub](https://github.com/ucoline/fkit/releases)
