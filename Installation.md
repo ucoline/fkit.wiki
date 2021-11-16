@@ -9,7 +9,7 @@ If you are on Windows, we recommend [downloading Git for Windows](https://gitfor
 
 ## Installation
 
-To get Fkit app using git clone, open your terminal and run the following command:
+To get Fkit app, open your terminal and run the following command:
 
 ```sh
 git clone https://github.com/ucoline/fkit.git
