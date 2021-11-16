@@ -1,15 +1,4 @@
-## Release Notes
-
-Latest version: ![Version](https://img.shields.io/github/package-json/v/ucoline/fkit)
-
-You can see more releases on [GitHub](https://github.com/ucoline/fkit/releases)
-
 ## Requirements
-
-- [Webpack](https://webpack.js.org/) >= 5
-- [Node.js](https://nodejs.org/en/) >= 10.13.0 (LTS)
-
-## Installation
 
 First, let’s make sure that your development environment is ready.
 
@@ -17,6 +6,10 @@ First, let’s make sure that your development environment is ready.
 * You’ll be using your own text editor and terminal app for this tutorial.
 
 If you are on Windows, we recommend [downloading Git for Windows](https://gitforwindows.org/) and use **Git Bash** that comes with it, which supports the UNIX-specific commands in this tutorial.
+- [Webpack](https://webpack.js.org/) >= 5
+- [Node.js](https://nodejs.org/en/) >= 10.13.0 (LTS)
+
+## Installation
 
 ### Create a Fkit app
 
@@ -49,3 +42,9 @@ This starts your development environment accessible by default at [http://localh
 Congratulations 🎉🎉🎉 Now you’re ready to make changes to your pages!
 
 Try editing the home page in `src/pages/index.html`. Saved changes will live reload in the browser.
+
+## Release Notes
+
+Latest version: ![Version](https://img.shields.io/github/package-json/v/ucoline/fkit)
+
+You can see more releases on [GitHub](https://github.com/ucoline/fkit/releases)
