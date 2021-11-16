@@ -30,3 +30,9 @@ Builds the theme for production to the `public` folder.\
 It correctly bundles App in production mode and optimizes the build for the best performance.
 
 The build is minified and the filenames include the hashes.
+
+## Release Notes
+
+Latest version: ![Version](https://img.shields.io/github/package-json/v/ucoline/fkit)
+
+You can see more releases on [GitHub](https://github.com/ucoline/fkit/releases)
