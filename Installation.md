@@ -6,12 +6,8 @@ First, let’s make sure that your development environment is ready.
 * You’ll be using your own text editor and terminal app for this tutorial.
 
 If you are on Windows, we recommend [downloading Git for Windows](https://gitforwindows.org/) and use **Git Bash** that comes with it, which supports the UNIX-specific commands in this tutorial.
-- [Webpack](https://webpack.js.org/) >= 5
-- [Node.js](https://nodejs.org/en/) >= 10.13.0 (LTS)
 
 ## Installation
-
-### Create a Fkit app
 
 To get Fkit app using git clone, open your terminal and run the following command:
 
