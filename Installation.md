@@ -35,6 +35,8 @@ npm run start
 
 This starts your development environment accessible by default at [http://localhost:8080/](http://localhost:8080/)
 
-Congratulations 🎉🎉🎉 Now you’re ready to make changes to your pages!
+Congratulations 🎉🎉🎉 
+
+Now you’re ready to make changes to your pages!
 
 Try editing the home page in `src/pages/index.html`. Saved changes will live reload in the browser.
